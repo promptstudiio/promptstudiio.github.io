@@ -131,6 +131,20 @@ async function copyPrompt(button) {
   const prompt = document.getElementById(button.dataset.copy).textContent;
   const copied = await writePrompt(prompt);
   change.pending = false;
+  if (copied) {
+    try {
+      const card = button.closest(".lighting-card");
+      if (typeof window.ap === "function") {
+        window.ap("track", "prompt_copy", {
+          lighting_name: card.querySelector("h3").textContent.trim(),
+          lighting_id: card.dataset.lighting,
+          tool: "lighting_lab"
+        });
+      }
+    } catch {
+      // Analytics must never interrupt copying or its confirmation.
+    }
+  }
 
   renderCopyState(button, copied ? "COPIED ✓" : "TRY AGAIN", copied ? "copied" : "failed");
   clearTimeout(errorTimer);
