@@ -1,0 +1,880 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0A1325">
+  <meta name="description" content="آزمایشگاه نورپردازی پرامپت استودیو؛ ۳۰ نمونهٔ نورپردازی و پرامپت آماده برای ویرایش عکس با هوش مصنوعی.">
+  <title>PROMPTSTUDIIO | AI Lighting Lab</title>
+  <link rel="icon" href="./assets/logo.png" type="image/png">
+  <link rel="preload" href="./assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./assets/fonts/vazirmatn.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./styles.css">
+  <!-- AdPix tag (ap.js) -->
+<script>!function(s){s.ap=s.ap||function(){(s.ap.q=s.ap.q||[]).push(arguments)}}(window);</script>
+<script async src="https://cdn.adpix.net/t.js?id=AP-719207896F&v=4"></script>
+<script>
+  ap('init', { id: 'AP-719207896F', endpoint: 'https://collect.adpix.net' });
+</script>
+<!-- End AdPix tag -->
+  <script src="./app.js?v=analytics-1" defer></script>
+  <style id="social-footer-styles">
+    .social-footer { display:flex; flex-direction:column; align-items:center; gap:12px; padding-block:28px; border-bottom:1px solid var(--line); }
+    .social-footer-title { color:var(--muted); font:600 .76rem/1.3 var(--latin); letter-spacing:.16em; text-transform:uppercase; }
+    .social-links { display:flex; justify-content:center; flex-wrap:wrap; gap:10px; width:100%; }
+    .social-link { display:inline-flex; align-items:center; justify-content:center; gap:9px; min-height:48px; min-width:132px; padding:11px 17px; border:1px solid var(--line); border-radius:12px; background:linear-gradient(145deg,#23395790,#12274a70); box-shadow:inset 0 1px 0 #ffffff0d; color:var(--ink); font:600 .92rem/1.3 var(--latin); transition:transform .24s var(--ease),border-color .24s,background .24s,box-shadow .24s; }
+    .social-link svg { width:21px; height:21px; flex:none; }
+    .social-link:active { transform:scale(.97); }
+    @media (hover:hover) { .social-link:hover { transform:translateY(-3px); border-color:#a5c7ff99; background:#00429c50; box-shadow:0 6px 24px #00429c35; } }
+    @media (max-width:380px) { .social-links { gap:8px; } .social-link { min-width:0; flex:1 1 0; padding-inline:9px; gap:7px; } }
+    @media (max-width:420px) { .footer-layout { flex-wrap:wrap; padding-block:14px; } }
+    @media (prefers-reduced-motion:reduce) { .social-link:hover,.social-link:active { transform:none; } }
+  </style>
+
+<style id="hero-3d-styles">
+.navigation{direction:rtl}
+.hero{background:radial-gradient(ellipse at 22% 64%,#123b7e 0%,#10274a 32%,transparent 68%),var(--background)}
+.hero-grid{mask-image:radial-gradient(ellipse at 25% 55%,#000,transparent 72%)}
+.hero .aurora{inset:-15% 13% -25% -18%;transform-origin:30% 50%;background:radial-gradient(ellipse at 31% 68%,#578cff55 0%,#165fea24 26%,transparent 60%),radial-gradient(ellipse at 40% 67%,#00429c99,transparent 70%)}
+.hero-layout{direction:rtl;gap:clamp(28px,5vw,76px)}
+.hero-copy{text-align:right;direction:rtl}
+.hero-kicker{justify-content:flex-start}
+.hero h1{margin:0 0 23px auto;text-align:right}
+.hero-description{margin-right:0;margin-left:auto}
+.hero-stage{position:relative;min-width:0;direction:ltr;perspective:1100px;isolation:isolate}
+.hero-stage::before{content:"";position:absolute;z-index:-1;inset:12% 1% 0;border-radius:50%;background:radial-gradient(ellipse,#4b91ff50 0%,#00429c50 32%,transparent 72%);filter:blur(24px);pointer-events:none;animation:hero-halo 8s ease-in-out infinite alternate}
+.hero-float{position:relative;transform-style:preserve-3d;animation:hero-float 7s ease-in-out infinite}
+.hero-display{--rx:0deg;--ry:0deg;--shine-x:45%;--shine-y:15%;transform:rotateX(var(--rx)) rotateY(var(--ry));transform-style:preserve-3d;animation:none;transition:transform .28s var(--ease);padding-inline:12px;background:linear-gradient(145deg,#8abaff25,#14294eea 38%,#0d1d37ee);border-color:#a6caff72;box-shadow:inset 0 1px 0 #e0eeff38,0 30px 65px #030a1a99,0 0 55px #4f89ff26;backdrop-filter:none}
+.hero-display::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(ellipse at var(--shine-x) var(--shine-y),#dcecff24,transparent 58%);opacity:.8}
+.hero-display::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(117deg,transparent 38%,#d1e8ff12 47%,#d1e8ff22 50%,transparent 60%);background-size:260% 100%;background-position:150% 0;animation:hero-sheen 9s ease-in-out infinite}
+.hero-display .display-header,.hero-display .display-footer{position:relative;transform:translateZ(12px)}
+.hero-display .filmstrip{gap:8px;transform-style:preserve-3d;padding-block:5px}
+.hero-display .film-frame{border-radius:9px;box-shadow:0 10px 24px #02071180;transform:translateZ(22px);transition:transform .4s var(--ease),box-shadow .4s var(--ease)}
+.hero-display .film-frame:nth-child(2){transform:translateZ(39px) translateY(-4px);border-color:#b3d2ff55;box-shadow:0 13px 30px #02071199}
+@media (hover:hover) and (pointer:fine){.hero-display .film-frame:hover{transform:translateZ(55px) translateY(-6px);box-shadow:0 16px 35px #020711b0}}
+@keyframes hero-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+@keyframes hero-halo{from{opacity:.64;transform:scale(.94)}to{opacity:1;transform:scale(1.05)}}
+@keyframes hero-sheen{0%,28%{background-position:150% 0}66%,100%{background-position:-150% 0}}
+@media(min-width:760px){.hero-layout{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);padding-block:clamp(64px,7vw,106px)}}
+@media(max-width:759px){.hero-layout{padding-block:43px 39px}.hero-stage{margin-inline:3px;perspective:900px}.hero-display{padding-inline:8px}.hero-display .filmstrip{gap:5px}.hero-display .film-frame{transform:translateZ(10px)}.hero-display .film-frame:nth-child(2){transform:translateZ(17px) translateY(-3px)}}
+@media(prefers-reduced-motion:reduce){.hero-float,.hero-display,.hero-display .film-frame,.hero-display .film-frame:nth-child(2),.hero-display .display-header,.hero-display .display-footer{transform:none!important}.hero-display::after{display:none}}
+</style>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">پرش به محتوا</a>
+  <header class="site-header">
+    <nav class="shell navigation" aria-label="ناوبری اصلی">
+      <a class="brand" href="#top" lang="en" dir="ltr">
+        <img src="./assets/logo.png" width="240" height="158" alt="">
+        <span>PROMPTSTUDIIO</span>
+      </a>
+      <div class="nav-links">
+        <a href="#library">آزمایشگاه نور</a>
+        <a href="#tools">ابزارها</a>
+      </div>
+      <a class="nav-action" href="#guide"><span class="help-icon" aria-hidden="true">?</span> راهنما</a>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-atmosphere" aria-hidden="true">
+        <div class="aurora"></div>
+        <div class="hero-grid"></div>
+      </div>
+      <div class="shell hero-layout">
+        <div class="hero-copy">
+          <p class="hero-kicker"><span aria-hidden="true"></span> استودیوی خلاقیت با هوش مصنوعی</p>
+          <h1 id="hero-title" dir="ltr" lang="en"><span>PROMPTSTUDIIO</span></h1>
+          <div class="hero-description">
+            <p class="hero-lead">یک عکس، سی نورپردازی متفاوت.</p>
+            <p class="hero-body">نور تصویرت را از نو بساز. یک سبک را انتخاب کن، پرامپت را کپی کن و آن را با عکس مرجع در ابزار هوش مصنوعی‌ات اجرا کن.</p>
+            <a class="primary-button" href="#library">
+              ورود به آزمایشگاه نور <span class="aperture" aria-hidden="true"></span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-stage"><div class="hero-float">
+        <figure class="hero-display glass" dir="ltr">
+          <figcaption class="display-header">
+            <span class="display-title" lang="en"><span class="aperture" aria-hidden="true"></span> AI LIGHTING LAB</span>
+            <span class="display-live" dir="rtl"><span class="status-dot" aria-hidden="true"></span> فعال</span>
+          </figcaption>
+          <div class="filmstrip">
+            <div class="film-frame">
+              <img src="./assets/lighting/04.webp" width="768" height="1376" decoding="async" alt="پرتره با نور اضطراری قرمز">
+              <span lang="en">RED EMERGENCY</span>
+            </div>
+            <div class="film-frame">
+              <img src="./assets/lighting/20.webp" width="768" height="1376" fetchpriority="high" decoding="async" alt="پرتره با نور آبی یک صاعقه">
+              <span lang="en">LIGHTNING FLASH</span>
+            </div>
+            <div class="film-frame">
+              <img src="./assets/lighting/26.webp" width="768" height="1376" decoding="async" alt="پرتره با نور نئون آبی و صورتی">
+              <span lang="en">NEON SIGN</span>
+            </div>
+          </div>
+          <div class="display-footer">
+            <span lang="en" class="display-caption">LIGHTING STUDIES</span>
+            <span class="display-number" dir="rtl">۳۰ سبک نورپردازی</span>
+          </div>
+        </figure>
+        </div></div>
+      </div>
+    </section>
+
+    <section class="shell library section" id="library" aria-labelledby="library-title">
+      <div class="section-heading" data-reveal>
+        <div>
+          <p class="section-kicker">کتابخانهٔ نورپردازی</p>
+          <h2 class="section-title" lang="en" dir="ltr" id="library-title">AI Lighting Lab</h2>
+          <p class="section-copy">پرامپت کامل هر سبک را با یک لمس کپی کن. برای دیدن جزئیات، تصویر را باز کن.</p>
+        </div>
+        <output id="count" class="catalog-count" for="search" aria-live="polite">۳۰ سبک</output>
+      </div>
+
+      <div class="library-controls" id="library-controls" hidden>
+        <label class="search-field">
+          <span class="search-icon" aria-hidden="true"></span>
+          <span class="sr-only">جست‌وجو بر اساس نام یا شمارهٔ نورپردازی</span>
+          <input id="search" type="search" placeholder="جست‌وجوی نام یا شمارهٔ نور" autocomplete="off" spellcheck="false">
+        </label>
+        <label class="jump-field">
+          <span class="sr-only">انتخاب سریع نورپردازی</span>
+          <select id="jump">
+            <option value="">انتخاب سریع نورپردازی</option>
+            <option value="light-01" lang="en" dir="ltr">01. High Key</option>
+            <option value="light-02" lang="en" dir="ltr">02. Low Key</option>
+            <option value="light-03" lang="en" dir="ltr">03. Dappled Light</option>
+            <option value="light-04" lang="en" dir="ltr">04. Red Emergency Light</option>
+            <option value="light-05" lang="en" dir="ltr">05. Golden Hour</option>
+            <option value="light-06" lang="en" dir="ltr">06. Rim Light</option>
+            <option value="light-07" lang="en" dir="ltr">07. Candlelight</option>
+            <option value="light-08" lang="en" dir="ltr">08. Venetian Blinds</option>
+            <option value="light-09" lang="en" dir="ltr">09. Sodium Vapor</option>
+            <option value="light-10" lang="en" dir="ltr">10. Direct Flash</option>
+            <option value="light-11" lang="en" dir="ltr">11. Firelight</option>
+            <option value="light-12" lang="en" dir="ltr">12. Clamshell</option>
+            <option value="light-13" lang="en" dir="ltr">13. Moonlight</option>
+            <option value="light-14" lang="en" dir="ltr">14. Colored Gels</option>
+            <option value="light-15" lang="en" dir="ltr">15. Backlit Silhouette</option>
+            <option value="light-16" lang="en" dir="ltr">16. Fluorescent</option>
+            <option value="light-17" lang="en" dir="ltr">17. Underlighting</option>
+            <option value="light-18" lang="en" dir="ltr">18. Flashlight</option>
+            <option value="light-19" lang="en" dir="ltr">19. Practicals</option>
+            <option value="light-20" lang="en" dir="ltr">20. Lightning Flash</option>
+            <option value="light-21" lang="en" dir="ltr">21. Rembrandt</option>
+            <option value="light-22" lang="en" dir="ltr">22. Split</option>
+            <option value="light-23" lang="en" dir="ltr">23. Hard Top Light</option>
+            <option value="light-24" lang="en" dir="ltr">24. Overcast Soft Light</option>
+            <option value="light-25" lang="en" dir="ltr">25. Butterfly</option>
+            <option value="light-26" lang="en" dir="ltr">26. Neon Sign</option>
+            <option value="light-27" lang="en" dir="ltr">27. Window Light</option>
+            <option value="light-28" lang="en" dir="ltr">28. Stage Spotlight</option>
+            <option value="light-29" lang="en" dir="ltr">29. Blue Hour</option>
+            <option value="light-30" lang="en" dir="ltr">30. Tv Glow</option>
+          </select>
+          <span class="chevron" aria-hidden="true"></span>
+        </label>
+        <details class="guide" id="guide">
+          <summary><span class="help-icon" aria-hidden="true">?</span> راهنمای اجرا <span class="chevron" aria-hidden="true"></span></summary>
+          <div class="guide-body">
+            <ol>
+              <li>عکس مرجع را در Nano Banana یا ابزار ویرایش تصویر خودت بارگذاری کن.</li>
+              <li>نمونه‌های نورپردازی را ببین و سبک دلخواهت را انتخاب کن.</li>
+              <li>پرامپت کامل را کپی کن و آن را همراه عکس اصلی اجرا کن.</li>
+            </ol>
+          </div>
+        </details>
+      </div>
+      <noscript><p class="empty-state">برای کپی پرامپت و جست‌وجو، جاوااسکریپت مرورگر را فعال کن.</p></noscript>
+
+      <div class="catalog" id="catalog" dir="ltr">
+        <article class="lighting-card glass" id="light-01" data-lighting="01">
+          <a class="photo-link" href="./assets/lighting/01.webp" aria-label="بزرگ‌نمایی تصویر HIGH KEY">
+            <img src="./assets/lighting/01.webp" width="768" height="1376" loading="lazy" decoding="async" alt="HIGH KEY" lang="en">
+            <span class="photo-index" aria-hidden="true">01</span>
+            <span class="expand-icon" aria-hidden="true"></span>
+          </a>
+          <div class="card-detail">
+            <h3 lang="en">HIGH KEY</h3>
+            <button class="copy-button" type="button" lang="en" aria-label="COPY PROMPT: HIGH KEY" data-copy="full-01">
+              <span class="copy-icon" aria-hidden="true"></span><span class="copy-label">COPY PROMPT</span>
+            </button>
+          </div>
+          <pre id="full-01" lang="en" hidden>Keep: Relight this exact reference photograph. Preserve the same subject or subjects, their exact identity, facial features, natural age, skin tone, hair, body proportions, pose, expression, clothing and any existing accessories. Keep the same objects, environment, background, composition, framing, camera position, perspective and original aspect ratio. Only the lighting changes.
+
+Remove: Remove all of the existing lighting first, including its shadows, highlights, reflections, color casts, light beams and atmospheric glow. Add only the lighting required by the new setup. Adapt the lighting to the existing scene; simulate any missing light source from outside the frame instead of adding new objects, accessories or architectural features.
+
+New lighting: High key: bright soft light everywhere, almost no shadows, light airy tones, the existing scene looks bright and clean, low contrast.
+
+Finish: Shadows, highlights, skin tones, reflections on any existing reflective surfaces and the colors of the scene must all follow the new lighting. Preserve natural skin texture and the original photographic style and detail. Keep the original image dimensions and aspect ratio. Do not change the subject or scene, add or remove objects or people, or introduce text or watermarks.</pre>
+        </article>
+        <article class="lighting-card glass" id="light-02" data-lighting="02">
+          <a class="photo-link" href="./assets/lighting/02.webp" aria-label="بزرگ‌نمایی تصویر LOW KEY">
+            <img src="./assets/lighting/02.webp" width="768" height="1376" loading="lazy" decoding="async" alt="LOW KEY" lang="en">
+            <span class="photo-index" aria-hidden="true">02</span>
+            <span class="expand-icon" aria-hidden="true"></span>
+          </a>
+          <div class="card-detail">
+            <h3 lang="en">LOW KEY</h3>
+            <button class="copy-button" type="button" lang="en" aria-label="COPY PROMPT: LOW KEY" data-copy="full-02">
+              <span class="copy-icon" aria-hidden="true"></span><span class="copy-label">COPY PROMPT</span>
+            </button>
+          </div>
+          <pre id="full-02" lang="en" hidden>Keep: Relight this exact reference photograph. Preserve the same subject or subjects, their exact identity, facial features, natural age, skin tone, hair, body proportions, pose, expression, clothing and any existing accessories. Keep the same objects, environment, background, composition, framing, camera position, perspective and original aspect ratio. Only the lighting changes.
+
+Remove: Remove all of the existing lighting first, including its shadows, highlights, reflections, color casts, light beams and atmospheric glow. Add only the lighting required by the new setup. Adapt the lighting to the existing scene; simulate any missing light source from outside the frame instead of adding new objects, accessories or architectural features.
+
+New lighting: Low key: one small hard light on part of the subject’s face, most of the frame in deep black shadow, high contrast, moody.
+
+Finish: Shadows, highlights, skin tones, reflections on any existing reflective surfaces and the colors of the scene must all follow the new lighting. Preserve natural skin texture and the original photographic style and detail. Keep the original image dimensions and aspect ratio. Do not change the subject or scene, add or remove objects or people, or introduce text or watermarks.</pre>
+        </article>
+        <article class="lighting-card glass" id="light-03" data-lighting="03">
+          <a class="photo-link" href="./assets/lighting/03.webp" aria-label="بزرگ‌نمایی تصویر DAPPLED LIGHT">
+            <img src="./assets/lighting/03.webp" width="768" height="1376" loading="lazy" decoding="async" alt="DAPPLED LIGHT" lang="en">
+            <span class="photo-index" aria-hidden="true">03</span>
+            <span class="expand-icon" aria-hidden="true"></span>
+          </a>
+          <div class="card-detail">
+            <h3 lang="en">DAPPLED LIGHT</h3>
+            <button class="copy-button" type="button" lang="en" aria-label="COPY PROMPT: DAPPLED LIGHT" data-copy="full-03">
+              <span class="copy-icon" aria-hidden="true"></span><span class="copy-label">COPY PROMPT</span>
+            </button>
+          </div>
+          <pre id="full-03" lang="en" hidden>Keep: Relight this exact reference photograph. Preserve the same subject or subjects, their exact identity, facial features, natural age, skin tone, hair, body proportions, pose, expression, clothing and any existing accessories. Keep the same objects, environment, background, composition, framing, camera position, perspective and original aspect ratio. Only the lighting changes.
+
+Remove: Remove all of the existing lighting first, including its shadows, highlights, reflections, color casts, light beams and atmospheric glow. Add only the lighting required by the new setup. Adapt the lighting to the existing scene; simulate any missing light source from outside the frame instead of adding new objects, accessories or architectural features.
+
+New lighting: Dappled light: simulate sunlight filtered through leaves and vines, with scattered spots and leaf patterns across the subject’s face, clothing and existing surroundings.
+
+Finish: Shadows, highlights, skin tones, reflections on any existing reflective surfaces and the colors of the scene must all follow the new lighting. Preserve natural skin texture and the original photographic style and detail. Keep the original image dimensions and aspect ratio. Do not change the subject or scene, add or remove objects or people, or introduce text or watermarks.</pre>
+        </article>
+        <article class="lighting-card glass" id="light-04" data-lighting="04">
+          <a class="photo-link" href="./assets/lighting/04.webp" aria-label="بزرگ‌نمایی تصویر RED EMERGENCY LIGHT">
+            <img src="./assets/lighting/04.webp" width="768" height="1376" loading="lazy" decoding="async" alt="RED EMERGENCY LIGHT" lang="en">
+            <span class="photo-index" aria-hidden="true">04</span>
+            <span class="expand-icon" aria-hidden="true"></span>
+          </a>
+          <div class="card-detail">
+            <h3 lang="en">RED EMERGENCY LIGHT</h3>
+            <button class="copy-button" type="button" lang="en" aria-label="COPY PROMPT: RED EMERGENCY LIGHT" data-copy="full-04">
+              <span class="copy-icon" aria-hidden="true"></span><span class="copy-label">COPY PROMPT</span>
+            </button>
+          </div>
+          <pre id="full-04" lang="en" hidden>Keep: Relight this exact reference photograph. Preserve the same subject or subjects, their exact identity, facial features, natural age, skin tone, hair, body proportions, pose, expression, clothing and any existing accessories. Keep the same objects, environment, background, composition, framing, camera position, perspective and original aspect ratio. Only the lighting changes.
+
+Remove: Remove all of the existing lighting first, including its shadows, highlights, reflections, color casts, light beams and atmospheric glow. Add only the lighting required by the new setup. Adapt the lighting to the existing scene; simulate any missing light source from outside the frame instead of adding new objects, accessories or architectural features.
+
+New lighting: Red emergency light: light from a rotating red emergency source, deep red light washing over the subject and surroundings, red-black shadows, alarm mood.
+
+Finish: Shadows, highlights, skin tones, reflections on any existing reflective surfaces and the colors of the scene must all follow the new lighting. Preserve natural skin texture and the original photographic style and detail. Keep the original image dimensions and aspect ratio. Do not change the subject or scene, add or remove objects or people, or introduce text or watermarks.</pre>
+        </article>
+        <article class="lighting-card glass" id="light-05" data-lighting="05">
+          <a class="photo-link" href="./assets/lighting/05.webp" aria-label="بزرگ‌نمایی تصویر GOLDEN HOUR">
+            <img src="./assets/lighting/05.webp" width="768" height="1376" loading="lazy" decoding="async" alt="GOLDEN HOUR" lang="en">
+            <span class="photo-index" aria-hidden="true">05</span>
+            <span class="expand-icon" aria-hidden="true"></span>
+          </a>
+          <div class="card-detail">
+            <h3 lang="en">GOLDEN HOUR</h3>
+            <button class="copy-button" type="button" lang="en" aria-label="COPY PROMPT: GOLDEN HOUR" data-copy="full-05">
+              <span class="copy-icon" aria-hidden="true"></span><span class="copy-label">COPY PROMPT</span>
+            </button>
+          </div>
+          <pre id="full-05" lang="en" hidden>Keep: Relight this exact reference photograph. Preserve the same subject or subjects, their exact identity, facial features, natural age, skin tone, hair, body proportions, pose, expression, clothing and any existing accessories. Keep the same objects, environment, background, composition, framing, camera position, perspective and original aspect ratio. Only the lighting changes.
+
+Remove: Remove all of the existing lighting first, including its shadows, highlights, reflections, color casts, light beams and atmospheric glow. Add only the lighting required by the new setup. Adapt the lighting to the existing scene; simulate any missing light source from outside the frame instead of adding new objects, accessories or architectural features.
+
+New lighting: Golden hour: low warm orange sun from frame left, raking almost sideways across the scene, long soft shadows, the subject’s face glowing amber, the background in warm shade.
+
+Finish: Shadows, highlights, skin tones, reflections on any existing reflective surfaces and the colors of the scene must all follow the new lighting. Preserve natural skin texture and the original photographic style and detail. Keep the original image dimensions and aspect ratio. Do not change the subject or scene, add or remove objects or people, or introduce text or watermarks.</pre>
+        </article>
+        <article class="lighting-card glass" id="light-06" data-lighting="06">
+          <a class="photo-link" href="./assets/lighting/06.webp" aria-label="بزرگ‌نمایی تصویر RIM LIGHT">
+            <img src="./assets/lighting/06.webp" width="768" height="1376" loading="lazy" decoding="async" alt="RIM LIGHT" lang="en">
+            <span class="photo-index" aria-hidden="true">06</span>
+            <span class="expand-icon" aria-hidden="true"></span>
+          </a>
+          <div class="card-detail">
+            <h3 lang="en">RIM LIGHT</h3>
+            <button class="copy-button" type="button" lang="en" aria-label="COPY PROMPT: RIM LIGHT" data-copy="full-06">
+              <span class="copy-icon" aria-hidden="true"></span><span class="copy-label">COPY PROMPT</span>
+            </button>
+          </div>
+          <pre id="full-06" lang="en" hidden>Keep: Relight this exact reference photograph. Preserve the same subject or subjects, their exact identity, facial features, natural age, skin tone, hair, body proportions, pose, expression, clothing and any existing accessories. Keep the same objects, environment, background, composition, framing, camera position, perspective and original aspect ratio. Only the lighting changes.
+
+Remove: Remove all of the existing lighting first, including its shadows, highlights, reflections, color casts, light beams and atmospheric glow. Add only the lighting required by the new setup. Adapt the lighting to the existing scene; simulate any missing light source from outside the frame instead of adding new objects, accessories or architectural features.
+
+New lighting: Rim light: strong light from behind the subject, a thin bright outline tracing the hair, shoulders and arms, the face mostly in soft shadow, dark background.
+
+Finish: Shadows, highlights, skin tones, reflections on any existing reflective surfaces and the colors of the scene must all follow the new lighting. Preserve natural skin texture and the original photographic style and detail. Keep the original image dimensions and aspect ratio. Do not change the subject or scene, add or remove objects or people, or introduce text or watermarks.</pre>
+        </article>
+        <article class="lighting-card glass" id="light-07" data-lighting="07">
+          <a class="photo-link" href="./assets/lighting/07.webp" aria-label="بزرگ‌نمایی تصویر CANDLELIGHT">
+            <img src="./assets/lighting/07.webp" width="768" height="1376" loading="lazy" decoding="async" alt="CANDLELIGHT" lang="en">
+            <span class="photo-index" aria-hidden="true">07</span>
+            <span class="expand-icon" aria-hidden="true"></span>
+          </a>
+          <div class="card-detail">
+            <h3 lang="en">CANDLELIGHT</h3>
+            <button class="copy-button" type="button" lang="en" aria-label="COPY PROMPT: CANDLELIGHT" data-copy="full-07">
+              <span class="copy-icon" aria-hidden="true"></span><span class="copy-label">COPY PROMPT</span>
+            </button>
+          </div>
+          <pre id="full-07" lang="en" hidden>Keep: Relight this exact reference photograph. Preserve the same subject or subjects, their exact identity, facial features, natural age, skin tone, hair, body proportions, pose, expression, clothing and any existing accessories. Keep the same objects, environment, background, composition, framing, camera position, perspective and original aspect ratio. Only the lighting changes.
+
+Remove: Remove all of the existing lighting first, including its shadows, highlights, reflections, color casts, light beams and atmospheric glow. Add only the lighting required by the new setup. Adapt the lighting to the existing scene; simulate any missing light source from outside the frame instead of adding new objects, accessories or architectural features.
+
+New lighting: Candlelight: warm flickering orange candlelight from low beside the subject, illuminating the lower side of the face and any visible hands, the rest of the scene in deep darkness.
+
+Finish: Shadows, highlights, skin tones, reflections on any existing reflective surfaces and the colors of the scene must all follow the new lighting. Preserve natural skin texture and the original photographic style and detail. Keep the original image dimensions and aspect ratio. Do not change the subject or scene, add or remove objects or people, or introduce text or watermarks.</pre>
+        </article>
+        <article class="lighting-card glass" id="light-08" data-lighting="08">
+          <a class="photo-link" href="./assets/lighting/08.webp" aria-label="بزرگ‌نمایی تصویر VENETIAN BLINDS">
+            <img src="./assets/lighting/08.webp" width="768" height="1376" loading="lazy" decoding="async" alt="VENETIAN BLINDS" lang="en">
+            <span class="photo-index" aria-hidden="true">08</span>
+            <span class="expand-icon" aria-hidden="true"></span>
+          </a>
+          <div class="card-detail">
+            <h3 lang="en">VENETIAN BLINDS</h3>
+            <button class="copy-button" type="button" lang="en" aria-label="COPY PROMPT: VENETIAN BLINDS" data-copy="full-08">
+              <span class="copy-icon" aria-hidden="true"></span><span class="copy-label">COPY PROMPT</span>
+            </button>
+          </div>
+          <pre id="full-08" lang="en" hidden>Keep: Relight this exact reference photograph. Preserve the same subject or subjects, their exact identity, facial features, natural age, skin tone, hair, body proportions, pose, expression, clothing and any existing accessories. Keep the same objects, environment, background, composition, framing, camera position, perspective and original aspect ratio. Only the lighting changes.
+
+Remove: Remove all of the existing lighting first, including its shadows, highlights, reflections, color casts, light beams and atmospheric glow. Add only the lighting required by the new setup. Adapt the lighting to the existing scene; simulate any missing light source from outside the frame instead of adding new objects, accessories or architectural features.
+
+New lighting: Venetian blinds: hard sunlight through blinds out of frame left, bars of light and shadow across the subject’s face, torso and existing background, film noir.
+
+Finish: Shadows, highlights, skin tones, reflections on any existing reflective surfaces and the colors of the scene must all follow the new lighting. Preserve natural skin texture and the original photographic style and detail. Keep the original image dimensions and aspect ratio. Do not change the subject or scene, add or remove objects or people, or introduce text or watermarks.</pre>
+        </article>
+        <article class="lighting-card glass" id="light-09" data-lighting="09">
+          <a class="photo-link" href="./assets/lighting/09.webp" aria-label="بزرگ‌نمایی تصویر SODIUM VAPOR">
+            <img src="./assets/lighting/09.webp" width="768" height="1376" loading="lazy" decoding="async" alt="SODIUM VAPOR" lang="en">
+            <span class="photo-index" aria-hidden="true">09</span>
+            <span class="expand-icon" aria-hidden="true"></span>
+          </a>
+          <div class="card-detail">
+            <h3 lang="en">SODIUM VAPOR</h3>
+            <button class="copy-button" type="button" lang="en" aria-label="COPY PROMPT: SODIUM VAPOR" data-copy="full-09">
+              <span class="copy-icon" aria-hidden="true"></span><span class="copy-label">COPY PROMPT</span>
+            </button>
+          </div>
+          <pre id="full-09" lang="en" hidden>Keep: Relight this exact reference photograph. Preserve the same subject or subjects, their exact identity, facial features, natural age, skin tone, hair, body proportions, pose, expression, clothing and any existing accessories. Keep the same objects, environment, background, composition, framing, camera position, perspective and original aspect ratio. Only the lighting changes.
+
+Remove: Remove all of the existing lighting first, including its shadows, highlights, reflections, color casts, light beams and atmospheric glow. Add only the lighting required by the new setup. Adapt the lighting to the existing scene; simulate any missing light source from outside the frame instead of adding new objects, accessories or architectural features.
+
+New lighting: Sodium vapor: night, orange light from an old streetlamp entering from off frame, the whole scene turned orange and black, hard shadows.
+
+Finish: Shadows, highlights, skin tones, reflections on any existing reflective surfaces and the colors of the scene must all follow the new lighting. Preserve natural skin texture and the original photographic style and detail. Keep the original image dimensions and aspect ratio. Do not change the subject or scene, add or remove objects or people, or introduce text or watermarks.</pre>
+        </article>
+        <article class="lighting-card glass" id="light-10" data-lighting="10">
+          <a class="photo-link" href="./assets/lighting/10.webp" aria-label="بزرگ‌نمایی تصویر DIRECT FLASH">
+            <img src="./assets/lighting/10.webp" width="768" height="1376" loading="lazy" decoding="async" alt="DIRECT FLASH" lang="en">
+            <span class="photo-index" aria-hidden="true">10</span>
+            <span class="expand-icon" aria-hidden="true"></span>
+          </a>
+          <div class="card-detail">
+            <h3 lang="en">DIRECT FLASH</h3>
+            <button class="copy-button" type="button" lang="en" aria-label="COPY PROMPT: DIRECT FLASH" data-copy="full-10">
+              <span class="copy-icon" aria-hidden="true"></span><span class="copy-label">COPY PROMPT</span>
+            </button>
+          </div>
+          <pre id="full-10" lang="en" hidden>Keep: Relight this exact reference photograph. Preserve the same subject or subjects, their exact identity, facial features, natural age, skin tone, hair, body proportions, pose, expression, clothing and any existing accessories. Keep the same objects, environment, background, composition, framing, camera position, perspective and original aspect ratio. Only the lighting changes.
+
+Remove: Remove all of the existing lighting first, including its shadows, highlights, reflections, color casts, light beams and atmospheric glow. Add only the lighting required by the new setup. Adapt the lighting to the existing scene; simulate any missing light source from outside the frame instead of adding new objects, accessories or architectural features.
+
+New lighting: Direct flash: harsh on-camera flash from straight in front, flat bright face, a hard shadow right behind the subject where a surface is present, slightly blown highlights, background falling to dark, snapshot look.
+
+Finish: Shadows, highlights, skin tones, reflections on any existing reflective surfaces and the colors of the scene must all follow the new lighting. Preserve natural skin texture and the original photographic style and detail. Keep the original image dimensions and aspect ratio. Do not change the subject or scene, add or remove objects or people, or introduce text or watermarks.</pre>
+        </article>
+        <article class="lighting-card glass" id="light-11" data-lighting="11">
+          <a class="photo-link" href="./assets/lighting/11.webp" aria-label="بزرگ‌نمایی تصویر FIRELIGHT">
+            <img src="./assets/lighting/11.webp" width="768" height="1376" loading="lazy" decoding="async" alt="FIRELIGHT" lang="en">
+            <span class="photo-index" aria-hidden="true">11</span>
+            <span class="expand-icon" aria-hidden="true"></span>
+          </a>
+          <div class="card-detail">
+            <h3 lang="en">FIRELIGHT</h3>
+            <button class="copy-button" type="button" lang="en" aria-label="COPY PROMPT: FIRELIGHT" data-copy="full-11">
+              <span class="copy-icon" aria-hidden="true"></span><span class="copy-label">COPY PROMPT</span>
+            </button>
+          </div>
+          <pre id="full-11" lang="en" hidden>Keep: Relight this exact reference photograph. Preserve the same subject or subjects, their exact identity, facial features, natural age, skin tone, hair, body proportions, pose, expression, clothing and any existing accessories. Keep the same objects, environment, background, composition, framing, camera position, perspective and original aspect ratio. Only the lighting changes.
+
+Remove: Remove all of the existing lighting first, including its shadows, highlights, reflections, color casts, light beams and atmospheric glow. Add only the lighting required by the new setup. Adapt the lighting to the existing scene; simulate any missing light source from outside the frame instead of adding new objects, accessories or architectural features.
+
+New lighting: Firelight: a small campfire just out of frame below the subject, warm orange flickering light from below and in front, dancing shadows on existing surfaces, subtle sparks in the air only if compatible with the original scene.
+
+Finish: Shadows, highlights, skin tones, reflections on any existing reflective surfaces and the colors of the scene must all follow the new lighting. Preserve natural skin texture and the original photographic style and detail. Keep the original image dimensions and aspect ratio. Do not change the subject or scene, add or remove objects or people, or introduce text or watermarks.</pre>
+        </article>
+        <article class="lighting-card glass" id="light-12" data-lighting="12">
+          <a class="photo-link" href="./assets/lighting/12.webp" aria-label="بزرگ‌نمایی تصویر CLAMSHELL">
+            <img src="./assets/lighting/12.webp" width="768" height="1376" loading="lazy" decoding="async" alt="CLAMSHELL" lang="en">
+            <span class="photo-index" aria-hidden="true">12</span>
+            <span class="expand-icon" aria-hidden="true"></span>
+          </a>
+          <div class="card-detail">
+            <h3 lang="en">CLAMSHELL</h3>
+            <button class="copy-button" type="button" lang="en" aria-label="COPY PROMPT: CLAMSHELL" data-copy="full-12">
+              <span class="copy-icon" aria-hidden="true"></span><span class="copy-label">COPY PROMPT</span>
+            </button>
+          </div>
+          <pre id="full-12" lang="en" hidden>Keep: Relight this exact reference photograph. Preserve the same subject or subjects, their exact identity, facial features, natural age, skin tone, hair, body proportions, pose, expression, clothing and any existing accessories. Keep the same objects, environment, background, composition, framing, camera position, perspective and original aspect ratio. Only the lighting changes.
+
+Remove: Remove all of the existing lighting first, including its shadows, highlights, reflections, color casts, light beams and atmospheric glow. Add only the lighting required by the new setup. Adapt the lighting to the existing scene; simulate any missing light source from outside the frame instead of adding new objects, accessories or architectural features.
+
+New lighting: Clamshell: soft key light above and in front plus soft fill from below, glowing face with minimal shadows, bright catchlights in both eyes if visible, beauty portrait lighting, dark background.
+
+Finish: Shadows, highlights, skin tones, reflections on any existing reflective surfaces and the colors of the scene must all follow the new lighting. Preserve natural skin texture and the original photographic style and detail. Keep the original image dimensions and aspect ratio. Do not change the subject or scene, add or remove objects or people, or introduce text or watermarks.</pre>
+        </article>
+        <article class="lighting-card glass" id="light-13" data-lighting="13">
+          <a class="photo-link" href="./assets/lighting/13.webp" aria-label="بزرگ‌نمایی تصویر MOONLIGHT">
+            <img src="./assets/lighting/13.webp" width="768" height="1376" loading="lazy" decoding="async" alt="MOONLIGHT" lang="en">
+            <span class="photo-index" aria-hidden="true">13</span>
+            <span class="expand-icon" aria-hidden="true"></span>
+          </a>
+          <div class="card-detail">
+            <h3 lang="en">MOONLIGHT</h3>
+            <button class="copy-button" type="button" lang="en" aria-label="COPY PROMPT: MOONLIGHT" data-copy="full-13">
+              <span class="copy-icon" aria-hidden="true"></span><span class="copy-label">COPY PROMPT</span>
+            </button>
+          </div>
+          <pre id="full-13" lang="en" hidden>Keep: Relight this exact reference photograph. Preserve the same subject or subjects, their exact identity, facial features, natural age, skin tone, hair, body proportions, pose, expression, clothing and any existing accessories. Keep the same objects, environment, background, composition, framing, camera position, perspective and original aspect ratio. Only the lighting changes.
+
+Remove: Remove all of the existing lighting first, including its shadows, highlights, reflections, color casts, light beams and atmospheric glow. Add only the lighting required by the new setup. Adapt the lighting to the existing scene; simulate any missing light source from outside the frame instead of adding new objects, accessories or architectural features.
+
+New lighting: Moonlight: cold silver-blue moonlight from an existing opening or off frame, very dim, a soft pale highlight on the subject’s face, everything else in deep blue-black darkness.
+
+Finish: Shadows, highlights, skin tones, reflections on any existing reflective surfaces and the colors of the scene must all follow the new lighting. Preserve natural skin texture and the original photographic style and detail. Keep the original image dimensions and aspect ratio. Do not change the subject or scene, add or remove objects or people, or introduce text or watermarks.</pre>
+        </article>
+        <article class="lighting-card glass" id="light-14" data-lighting="14">
+          <a class="photo-link" href="./assets/lighting/14.webp" aria-label="بزرگ‌نمایی تصویر COLORED GELS">
+            <img src="./assets/lighting/14.webp" width="768" height="1376" loading="lazy" decoding="async" alt="COLORED GELS" lang="en">
+            <span class="photo-index" aria-hidden="true">14</span>
+            <span class="expand-icon" aria-hidden="true"></span>
+          </a>
+          <div class="card-detail">
+            <h3 lang="en">COLORED GELS</h3>
+            <button class="copy-button" type="button" lang="en" aria-label="COPY PROMPT: COLORED GELS" data-copy="full-14">
+              <span class="copy-icon" aria-hidden="true"></span><span class="copy-label">COPY PROMPT</span>
+            </button>
+          </div>
+          <pre id="full-14" lang="en" hidden>Keep: Relight this exact reference photograph. Preserve the same subject or subjects, their exact identity, facial features, natural age, skin tone, hair, body proportions, pose, expression, clothing and any existing accessories. Keep the same objects, environment, background, composition, framing, camera position, perspective and original aspect ratio. Only the lighting changes.
+
+Remove: Remove all of the existing lighting first, including its shadows, highlights, reflections, color casts, light beams and atmospheric glow. Add only the lighting required by the new setup. Adapt the lighting to the existing scene; simulate any missing light source from outside the frame instead of adding new objects, accessories or architectural features.
+
+New lighting: Colored gels: teal light from one side, magenta from the other, saturated colors splitting across the subject’s face and clothing, music video look.
+
+Finish: Shadows, highlights, skin tones, reflections on any existing reflective surfaces and the colors of the scene must all follow the new lighting. Preserve natural skin texture and the original photographic style and detail. Keep the original image dimensions and aspect ratio. Do not change the subject or scene, add or remove objects or people, or introduce text or watermarks.</pre>
+        </article>
+        <article class="lighting-card glass" id="light-15" data-lighting="15">
+          <a class="photo-link" href="./assets/lighting/15.webp" aria-label="بزرگ‌نمایی تصویر BACKLIT SILHOUETTE">
+            <img src="./assets/lighting/15.webp" width="768" height="1376" loading="lazy" decoding="async" alt="BACKLIT SILHOUETTE" lang="en">
+            <span class="photo-index" aria-hidden="true">15</span>
+            <span class="expand-icon" aria-hidden="true"></span>
+          </a>
+          <div class="card-detail">
+            <h3 lang="en">BACKLIT SILHOUETTE</h3>
+            <button class="copy-button" type="button" lang="en" aria-label="COPY PROMPT: BACKLIT SILHOUETTE" data-copy="full-15">
+              <span class="copy-icon" aria-hidden="true"></span><span class="copy-label">COPY PROMPT</span>
+            </button>
+          </div>
+          <pre id="full-15" lang="en" hidden>Keep: Relight this exact reference photograph. Preserve the same subject or subjects, their exact identity, facial features, natural age, skin tone, hair, body proportions, pose, expression, clothing and any existing accessories. Keep the same objects, environment, background, composition, framing, camera position, perspective and original aspect ratio. Only the lighting changes.
+
+Remove: Remove all of the existing lighting first, including its shadows, highlights, reflections, color casts, light beams and atmospheric glow. Add only the lighting required by the new setup. Adapt the lighting to the existing scene; simulate any missing light source from outside the frame instead of adding new objects, accessories or architectural features.
+
+New lighting: Backlit silhouette: very bright light behind the subject illuminating the background, the subject becomes a dark silhouette, only the outline of the head, shoulders and any existing accessories readable.
+
+Finish: Shadows, highlights, skin tones, reflections on any existing reflective surfaces and the colors of the scene must all follow the new lighting. Preserve natural skin texture and the original photographic style and detail. Keep the original image dimensions and aspect ratio. Do not change the subject or scene, add or remove objects or people, or introduce text or watermarks.</pre>
+        </article>
+        <article class="lighting-card glass" id="light-16" data-lighting="16">
+          <a class="photo-link" href="./assets/lighting/16.webp" aria-label="بزرگ‌نمایی تصویر FLUORESCENT">
+            <img src="./assets/lighting/16.webp" width="768" height="1376" loading="lazy" decoding="async" alt="FLUORESCENT" lang="en">
+            <span class="photo-index" aria-hidden="true">16</span>
+            <span class="expand-icon" aria-hidden="true"></span>
+          </a>
+          <div class="card-detail">
+            <h3 lang="en">FLUORESCENT</h3>
+            <button class="copy-button" type="button" lang="en" aria-label="COPY PROMPT: FLUORESCENT" data-copy="full-16">
+              <span class="copy-icon" aria-hidden="true"></span><span class="copy-label">COPY PROMPT</span>
+            </button>
+          </div>
+          <pre id="full-16" lang="en" hidden>Keep: Relight this exact reference photograph. Preserve the same subject or subjects, their exact identity, facial features, natural age, skin tone, hair, body proportions, pose, expression, clothing and any existing accessories. Keep the same objects, environment, background, composition, framing, camera position, perspective and original aspect ratio. Only the lighting changes.
+
+Remove: Remove all of the existing lighting first, including its shadows, highlights, reflections, color casts, light beams and atmospheric glow. Add only the lighting required by the new setup. Adapt the lighting to the existing scene; simulate any missing light source from outside the frame instead of adding new objects, accessories or architectural features.
+
+New lighting: Fluorescent: light from overhead fluorescent tubes, cold greenish-white light from above, flat and sickly skin tones, unsettling.
+
+Finish: Shadows, highlights, skin tones, reflections on any existing reflective surfaces and the colors of the scene must all follow the new lighting. Preserve natural skin texture and the original photographic style and detail. Keep the original image dimensions and aspect ratio. Do not change the subject or scene, add or remove objects or people, or introduce text or watermarks.</pre>
+        </article>
+        <article class="lighting-card glass" id="light-17" data-lighting="17">
+          <a class="photo-link" href="./assets/lighting/17.webp" aria-label="بزرگ‌نمایی تصویر UNDERLIGHTING">
+            <img src="./assets/lighting/17.webp" width="768" height="1376" loading="lazy" decoding="async" alt="UNDERLIGHTING" lang="en">
+            <span class="photo-index" aria-hidden="true">17</span>
+            <span class="expand-icon" aria-hidden="true"></span>
+          </a>
+          <div class="card-detail">
+            <h3 lang="en">UNDERLIGHTING</h3>
+            <button class="copy-button" type="button" lang="en" aria-label="COPY PROMPT: UNDERLIGHTING" data-copy="full-17">
+              <span class="copy-icon" aria-hidden="true"></span><span class="copy-label">COPY PROMPT</span>
+            </button>
+          </div>
+          <pre id="full-17" lang="en" hidden>Keep: Relight this exact reference photograph. Preserve the same subject or subjects, their exact identity, facial features, natural age, skin tone, hair, body proportions, pose, expression, clothing and any existing accessories. Keep the same objects, environment, background, composition, framing, camera position, perspective and original aspect ratio. Only the lighting changes.
+
+Remove: Remove all of the existing lighting first, including its shadows, highlights, reflections, color casts, light beams and atmospheric glow. Add only the lighting required by the new setup. Adapt the lighting to the existing scene; simulate any missing light source from outside the frame instead of adding new objects, accessories or architectural features.
+
+New lighting: Underlighting: one light below the subject’s chin pointing up, shadows running upward across the face, glowing nose and brow, eerie horror look.
+
+Finish: Shadows, highlights, skin tones, reflections on any existing reflective surfaces and the colors of the scene must all follow the new lighting. Preserve natural skin texture and the original photographic style and detail. Keep the original image dimensions and aspect ratio. Do not change the subject or scene, add or remove objects or people, or introduce text or watermarks.</pre>
+        </article>
+        <article class="lighting-card glass" id="light-18" data-lighting="18">
+          <a class="photo-link" href="./assets/lighting/18.webp" aria-label="بزرگ‌نمایی تصویر FLASHLIGHT">
+            <img src="./assets/lighting/18.webp" width="768" height="1376" loading="lazy" decoding="async" alt="FLASHLIGHT" lang="en">
+            <span class="photo-index" aria-hidden="true">18</span>
+            <span class="expand-icon" aria-hidden="true"></span>
+          </a>
+          <div class="card-detail">
+            <h3 lang="en">FLASHLIGHT</h3>
+            <button class="copy-button" type="button" lang="en" aria-label="COPY PROMPT: FLASHLIGHT" data-copy="full-18">
+              <span class="copy-icon" aria-hidden="true"></span><span class="copy-label">COPY PROMPT</span>
+            </button>
+          </div>
+          <pre id="full-18" lang="en" hidden>Keep: Relight this exact reference photograph. Preserve the same subject or subjects, their exact identity, facial features, natural age, skin tone, hair, body proportions, pose, expression, clothing and any existing accessories. Keep the same objects, environment, background, composition, framing, camera position, perspective and original aspect ratio. Only the lighting changes.
+
+Remove: Remove all of the existing lighting first, including its shadows, highlights, reflections, color casts, light beams and atmospheric glow. Add only the lighting required by the new setup. Adapt the lighting to the existing scene; simulate any missing light source from outside the frame instead of adding new objects, accessories or architectural features.
+
+New lighting: Flashlight: dark scene, a single flashlight beam from off frame hitting the subject’s face and upper body, a hard round pool of white light with dust in the beam, everything else black.
+
+Finish: Shadows, highlights, skin tones, reflections on any existing reflective surfaces and the colors of the scene must all follow the new lighting. Preserve natural skin texture and the original photographic style and detail. Keep the original image dimensions and aspect ratio. Do not change the subject or scene, add or remove objects or people, or introduce text or watermarks.</pre>
+        </article>
+        <article class="lighting-card glass" id="light-19" data-lighting="19">
+          <a class="photo-link" href="./assets/lighting/19.webp" aria-label="بزرگ‌نمایی تصویر PRACTICALS">
+            <img src="./assets/lighting/19.webp" width="768" height="1376" loading="lazy" decoding="async" alt="PRACTICALS" lang="en">
+            <span class="photo-index" aria-hidden="true">19</span>
+            <span class="expand-icon" aria-hidden="true"></span>
+          </a>
+          <div class="card-detail">
+            <h3 lang="en">PRACTICALS</h3>
+            <button class="copy-button" type="button" lang="en" aria-label="COPY PROMPT: PRACTICALS" data-copy="full-19">
+              <span class="copy-icon" aria-hidden="true"></span><span class="copy-label">COPY PROMPT</span>
+            </button>
+          </div>
+          <pre id="full-19" lang="en" hidden>Keep: Relight this exact reference photograph. Preserve the same subject or subjects, their exact identity, facial features, natural age, skin tone, hair, body proportions, pose, expression, clothing and any existing accessories. Keep the same objects, environment, background, composition, framing, camera position, perspective and original aspect ratio. Only the lighting changes.
+
+Remove: Remove all of the existing lighting first, including its shadows, highlights, reflections, color casts, light beams and atmospheric glow. Add only the lighting required by the new setup. Adapt the lighting to the existing scene; simulate any missing light source from outside the frame instead of adding new objects, accessories or architectural features.
+
+New lighting: Practicals: lit only by light sources already visible in the scene, with warm glowing pools of light and dark gaps between them. If none are visible, simulate practical lighting from outside the frame without adding fixtures.
+
+Finish: Shadows, highlights, skin tones, reflections on any existing reflective surfaces and the colors of the scene must all follow the new lighting. Preserve natural skin texture and the original photographic style and detail. Keep the original image dimensions and aspect ratio. Do not change the subject or scene, add or remove objects or people, or introduce text or watermarks.</pre>
+        </article>
+        <article class="lighting-card glass" id="light-20" data-lighting="20">
+          <a class="photo-link" href="./assets/lighting/20.webp" aria-label="بزرگ‌نمایی تصویر LIGHTNING FLASH">
+            <img src="./assets/lighting/20.webp" width="768" height="1376" loading="lazy" decoding="async" alt="LIGHTNING FLASH" lang="en">
+            <span class="photo-index" aria-hidden="true">20</span>
+            <span class="expand-icon" aria-hidden="true"></span>
+          </a>
+          <div class="card-detail">
+            <h3 lang="en">LIGHTNING FLASH</h3>
+            <button class="copy-button" type="button" lang="en" aria-label="COPY PROMPT: LIGHTNING FLASH" data-copy="full-20">
+              <span class="copy-icon" aria-hidden="true"></span><span class="copy-label">COPY PROMPT</span>
+            </button>
+          </div>
+          <pre id="full-20" lang="en" hidden>Keep: Relight this exact reference photograph. Preserve the same subject or subjects, their exact identity, facial features, natural age, skin tone, hair, body proportions, pose, expression, clothing and any existing accessories. Keep the same objects, environment, background, composition, framing, camera position, perspective and original aspect ratio. Only the lighting changes.
+
+Remove: Remove all of the existing lighting first, including its shadows, highlights, reflections, color casts, light beams and atmospheric glow. Add only the lighting required by the new setup. Adapt the lighting to the existing scene; simulate any missing light source from outside the frame instead of adding new objects, accessories or architectural features.
+
+New lighting: Lightning flash: night storm lighting, a cold blue-white lightning flash entering through an existing opening or from off frame, harsh bright light freezing the moment, deep shadows, rain on glass only if already present.
+
+Finish: Shadows, highlights, skin tones, reflections on any existing reflective surfaces and the colors of the scene must all follow the new lighting. Preserve natural skin texture and the original photographic style and detail. Keep the original image dimensions and aspect ratio. Do not change the subject or scene, add or remove objects or people, or introduce text or watermarks.</pre>
+        </article>
+        <article class="lighting-card glass" id="light-21" data-lighting="21">
+          <a class="photo-link" href="./assets/lighting/21.webp" aria-label="بزرگ‌نمایی تصویر REMBRANDT">
+            <img src="./assets/lighting/21.webp" width="768" height="1376" loading="lazy" decoding="async" alt="REMBRANDT" lang="en">
+            <span class="photo-index" aria-hidden="true">21</span>
+            <span class="expand-icon" aria-hidden="true"></span>
+          </a>
+          <div class="card-detail">
+            <h3 lang="en">REMBRANDT</h3>
+            <button class="copy-button" type="button" lang="en" aria-label="COPY PROMPT: REMBRANDT" data-copy="full-21">
+              <span class="copy-icon" aria-hidden="true"></span><span class="copy-label">COPY PROMPT</span>
+            </button>
+          </div>
+          <pre id="full-21" lang="en" hidden>Keep: Relight this exact reference photograph. Preserve the same subject or subjects, their exact identity, facial features, natural age, skin tone, hair, body proportions, pose, expression, clothing and any existing accessories. Keep the same objects, environment, background, composition, framing, camera position, perspective and original aspect ratio. Only the lighting changes.
+
+Remove: Remove all of the existing lighting first, including its shadows, highlights, reflections, color casts, light beams and atmospheric glow. Add only the lighting required by the new setup. Adapt the lighting to the existing scene; simulate any missing light source from outside the frame instead of adding new objects, accessories or architectural features.
+
+New lighting: Rembrandt: one soft key light high and 45 degrees to the side, one side of the subject’s face lit, a small triangle of light on the shadowed cheek under the eye, dark background.
+
+Finish: Shadows, highlights, skin tones, reflections on any existing reflective surfaces and the colors of the scene must all follow the new lighting. Preserve natural skin texture and the original photographic style and detail. Keep the original image dimensions and aspect ratio. Do not change the subject or scene, add or remove objects or people, or introduce text or watermarks.</pre>
+        </article>
+        <article class="lighting-card glass" id="light-22" data-lighting="22">
+          <a class="photo-link" href="./assets/lighting/22.webp" aria-label="بزرگ‌نمایی تصویر SPLIT">
+            <img src="./assets/lighting/22.webp" width="768" height="1376" loading="lazy" decoding="async" alt="SPLIT" lang="en">
+            <span class="photo-index" aria-hidden="true">22</span>
+            <span class="expand-icon" aria-hidden="true"></span>
+          </a>
+          <div class="card-detail">
+            <h3 lang="en">SPLIT</h3>
+            <button class="copy-button" type="button" lang="en" aria-label="COPY PROMPT: SPLIT" data-copy="full-22">
+              <span class="copy-icon" aria-hidden="true"></span><span class="copy-label">COPY PROMPT</span>
+            </button>
+          </div>
+          <pre id="full-22" lang="en" hidden>Keep: Relight this exact reference photograph. Preserve the same subject or subjects, their exact identity, facial features, natural age, skin tone, hair, body proportions, pose, expression, clothing and any existing accessories. Keep the same objects, environment, background, composition, framing, camera position, perspective and original aspect ratio. Only the lighting changes.
+
+Remove: Remove all of the existing lighting first, including its shadows, highlights, reflections, color casts, light beams and atmospheric glow. Add only the lighting required by the new setup. Adapt the lighting to the existing scene; simulate any missing light source from outside the frame instead of adding new objects, accessories or architectural features.
+
+New lighting: Split: one hard light from exactly 90 degrees to the subject’s side, half the face lit and the other half in total darkness, a sharp line down the middle of the nose.
+
+Finish: Shadows, highlights, skin tones, reflections on any existing reflective surfaces and the colors of the scene must all follow the new lighting. Preserve natural skin texture and the original photographic style and detail. Keep the original image dimensions and aspect ratio. Do not change the subject or scene, add or remove objects or people, or introduce text or watermarks.</pre>
+        </article>
+        <article class="lighting-card glass" id="light-23" data-lighting="23">
+          <a class="photo-link" href="./assets/lighting/23.webp" aria-label="بزرگ‌نمایی تصویر HARD TOP LIGHT">
+            <img src="./assets/lighting/23.webp" width="768" height="1376" loading="lazy" decoding="async" alt="HARD TOP LIGHT" lang="en">
+            <span class="photo-index" aria-hidden="true">23</span>
+            <span class="expand-icon" aria-hidden="true"></span>
+          </a>
+          <div class="card-detail">
+            <h3 lang="en">HARD TOP LIGHT</h3>
+            <button class="copy-button" type="button" lang="en" aria-label="COPY PROMPT: HARD TOP LIGHT" data-copy="full-23">
+              <span class="copy-icon" aria-hidden="true"></span><span class="copy-label">COPY PROMPT</span>
+            </button>
+          </div>
+          <pre id="full-23" lang="en" hidden>Keep: Relight this exact reference photograph. Preserve the same subject or subjects, their exact identity, facial features, natural age, skin tone, hair, body proportions, pose, expression, clothing and any existing accessories. Keep the same objects, environment, background, composition, framing, camera position, perspective and original aspect ratio. Only the lighting changes.
+
+Remove: Remove all of the existing lighting first, including its shadows, highlights, reflections, color casts, light beams and atmospheric glow. Add only the lighting required by the new setup. Adapt the lighting to the existing scene; simulate any missing light source from outside the frame instead of adding new objects, accessories or architectural features.
+
+New lighting: Hard top light: one hard light directly above the subject, deep shadows in the eye sockets and under the nose and chin, bright top of the head and shoulders, interrogation mood.
+
+Finish: Shadows, highlights, skin tones, reflections on any existing reflective surfaces and the colors of the scene must all follow the new lighting. Preserve natural skin texture and the original photographic style and detail. Keep the original image dimensions and aspect ratio. Do not change the subject or scene, add or remove objects or people, or introduce text or watermarks.</pre>
+        </article>
+        <article class="lighting-card glass" id="light-24" data-lighting="24">
+          <a class="photo-link" href="./assets/lighting/24.webp" aria-label="بزرگ‌نمایی تصویر OVERCAST SOFT LIGHT">
+            <img src="./assets/lighting/24.webp" width="768" height="1376" loading="lazy" decoding="async" alt="OVERCAST SOFT LIGHT" lang="en">
+            <span class="photo-index" aria-hidden="true">24</span>
+            <span class="expand-icon" aria-hidden="true"></span>
+          </a>
+          <div class="card-detail">
+            <h3 lang="en">OVERCAST SOFT LIGHT</h3>
+            <button class="copy-button" type="button" lang="en" aria-label="COPY PROMPT: OVERCAST SOFT LIGHT" data-copy="full-24">
+              <span class="copy-icon" aria-hidden="true"></span><span class="copy-label">COPY PROMPT</span>
+            </button>
+          </div>
+          <pre id="full-24" lang="en" hidden>Keep: Relight this exact reference photograph. Preserve the same subject or subjects, their exact identity, facial features, natural age, skin tone, hair, body proportions, pose, expression, clothing and any existing accessories. Keep the same objects, environment, background, composition, framing, camera position, perspective and original aspect ratio. Only the lighting changes.
+
+Remove: Remove all of the existing lighting first, including its shadows, highlights, reflections, color casts, light beams and atmospheric glow. Add only the lighting required by the new setup. Adapt the lighting to the existing scene; simulate any missing light source from outside the frame instead of adding new objects, accessories or architectural features.
+
+New lighting: Overcast soft light: soft even daylight from a gray cloudy sky, reaching the subject directly or through an existing opening, almost no shadows, muted colors, low contrast, calm.
+
+Finish: Shadows, highlights, skin tones, reflections on any existing reflective surfaces and the colors of the scene must all follow the new lighting. Preserve natural skin texture and the original photographic style and detail. Keep the original image dimensions and aspect ratio. Do not change the subject or scene, add or remove objects or people, or introduce text or watermarks.</pre>
+        </article>
+        <article class="lighting-card glass" id="light-25" data-lighting="25">
+          <a class="photo-link" href="./assets/lighting/25.webp" aria-label="بزرگ‌نمایی تصویر BUTTERFLY">
+            <img src="./assets/lighting/25.webp" width="768" height="1376" loading="lazy" decoding="async" alt="BUTTERFLY" lang="en">
+            <span class="photo-index" aria-hidden="true">25</span>
+            <span class="expand-icon" aria-hidden="true"></span>
+          </a>
+          <div class="card-detail">
+            <h3 lang="en">BUTTERFLY</h3>
+            <button class="copy-button" type="button" lang="en" aria-label="COPY PROMPT: BUTTERFLY" data-copy="full-25">
+              <span class="copy-icon" aria-hidden="true"></span><span class="copy-label">COPY PROMPT</span>
+            </button>
+          </div>
+          <pre id="full-25" lang="en" hidden>Keep: Relight this exact reference photograph. Preserve the same subject or subjects, their exact identity, facial features, natural age, skin tone, hair, body proportions, pose, expression, clothing and any existing accessories. Keep the same objects, environment, background, composition, framing, camera position, perspective and original aspect ratio. Only the lighting changes.
+
+Remove: Remove all of the existing lighting first, including its shadows, highlights, reflections, color casts, light beams and atmospheric glow. Add only the lighting required by the new setup. Adapt the lighting to the existing scene; simulate any missing light source from outside the frame instead of adding new objects, accessories or architectural features.
+
+New lighting: Butterfly: one soft key light high and straight in front of the subject, a small butterfly-shaped shadow under the nose, soft shadows under the cheekbones and chin, glamour portrait lighting, dark background.
+
+Finish: Shadows, highlights, skin tones, reflections on any existing reflective surfaces and the colors of the scene must all follow the new lighting. Preserve natural skin texture and the original photographic style and detail. Keep the original image dimensions and aspect ratio. Do not change the subject or scene, add or remove objects or people, or introduce text or watermarks.</pre>
+        </article>
+        <article class="lighting-card glass" id="light-26" data-lighting="26">
+          <a class="photo-link" href="./assets/lighting/26.webp" aria-label="بزرگ‌نمایی تصویر NEON SIGN">
+            <img src="./assets/lighting/26.webp" width="768" height="1376" loading="lazy" decoding="async" alt="NEON SIGN" lang="en">
+            <span class="photo-index" aria-hidden="true">26</span>
+            <span class="expand-icon" aria-hidden="true"></span>
+          </a>
+          <div class="card-detail">
+            <h3 lang="en">NEON SIGN</h3>
+            <button class="copy-button" type="button" lang="en" aria-label="COPY PROMPT: NEON SIGN" data-copy="full-26">
+              <span class="copy-icon" aria-hidden="true"></span><span class="copy-label">COPY PROMPT</span>
+            </button>
+          </div>
+          <pre id="full-26" lang="en" hidden>Keep: Relight this exact reference photograph. Preserve the same subject or subjects, their exact identity, facial features, natural age, skin tone, hair, body proportions, pose, expression, clothing and any existing accessories. Keep the same objects, environment, background, composition, framing, camera position, perspective and original aspect ratio. Only the lighting changes.
+
+Remove: Remove all of the existing lighting first, including its shadows, highlights, reflections, color casts, light beams and atmospheric glow. Add only the lighting required by the new setup. Adapt the lighting to the existing scene; simulate any missing light source from outside the frame instead of adding new objects, accessories or architectural features.
+
+New lighting: Neon sign: pink neon light from one side and blue neon light from the other, glowing signs just out of frame, colors splitting across the subject’s face and any existing reflective accessories, deep shadows, night mood.
+
+Finish: Shadows, highlights, skin tones, reflections on any existing reflective surfaces and the colors of the scene must all follow the new lighting. Preserve natural skin texture and the original photographic style and detail. Keep the original image dimensions and aspect ratio. Do not change the subject or scene, add or remove objects or people, or introduce text or watermarks.</pre>
+        </article>
+        <article class="lighting-card glass" id="light-27" data-lighting="27">
+          <a class="photo-link" href="./assets/lighting/27.webp" aria-label="بزرگ‌نمایی تصویر WINDOW LIGHT">
+            <img src="./assets/lighting/27.webp" width="768" height="1376" loading="lazy" decoding="async" alt="WINDOW LIGHT" lang="en">
+            <span class="photo-index" aria-hidden="true">27</span>
+            <span class="expand-icon" aria-hidden="true"></span>
+          </a>
+          <div class="card-detail">
+            <h3 lang="en">WINDOW LIGHT</h3>
+            <button class="copy-button" type="button" lang="en" aria-label="COPY PROMPT: WINDOW LIGHT" data-copy="full-27">
+              <span class="copy-icon" aria-hidden="true"></span><span class="copy-label">COPY PROMPT</span>
+            </button>
+          </div>
+          <pre id="full-27" lang="en" hidden>Keep: Relight this exact reference photograph. Preserve the same subject or subjects, their exact identity, facial features, natural age, skin tone, hair, body proportions, pose, expression, clothing and any existing accessories. Keep the same objects, environment, background, composition, framing, camera position, perspective and original aspect ratio. Only the lighting changes.
+
+Remove: Remove all of the existing lighting first, including its shadows, highlights, reflections, color casts, light beams and atmospheric glow. Add only the lighting required by the new setup. Adapt the lighting to the existing scene; simulate any missing light source from outside the frame instead of adding new objects, accessories or architectural features.
+
+New lighting: Window light: soft daylight from a large window out of frame left, gentle falloff across the subject’s face, soft shadows on the right side, calm natural look, the rest of the scene in muted tones.
+
+Finish: Shadows, highlights, skin tones, reflections on any existing reflective surfaces and the colors of the scene must all follow the new lighting. Preserve natural skin texture and the original photographic style and detail. Keep the original image dimensions and aspect ratio. Do not change the subject or scene, add or remove objects or people, or introduce text or watermarks.</pre>
+        </article>
+        <article class="lighting-card glass" id="light-28" data-lighting="28">
+          <a class="photo-link" href="./assets/lighting/28.webp" aria-label="بزرگ‌نمایی تصویر STAGE SPOTLIGHT">
+            <img src="./assets/lighting/28.webp" width="768" height="1376" loading="lazy" decoding="async" alt="STAGE SPOTLIGHT" lang="en">
+            <span class="photo-index" aria-hidden="true">28</span>
+            <span class="expand-icon" aria-hidden="true"></span>
+          </a>
+          <div class="card-detail">
+            <h3 lang="en">STAGE SPOTLIGHT</h3>
+            <button class="copy-button" type="button" lang="en" aria-label="COPY PROMPT: STAGE SPOTLIGHT" data-copy="full-28">
+              <span class="copy-icon" aria-hidden="true"></span><span class="copy-label">COPY PROMPT</span>
+            </button>
+          </div>
+          <pre id="full-28" lang="en" hidden>Keep: Relight this exact reference photograph. Preserve the same subject or subjects, their exact identity, facial features, natural age, skin tone, hair, body proportions, pose, expression, clothing and any existing accessories. Keep the same objects, environment, background, composition, framing, camera position, perspective and original aspect ratio. Only the lighting changes.
+
+Remove: Remove all of the existing lighting first, including its shadows, highlights, reflections, color casts, light beams and atmospheric glow. Add only the lighting required by the new setup. Adapt the lighting to the existing scene; simulate any missing light source from outside the frame instead of adding new objects, accessories or architectural features.
+
+New lighting: Stage spotlight: one hard white spotlight from above and in front, a bright circle of light around the subject, haze in the beam, everything outside the circle in black, theater mood.
+
+Finish: Shadows, highlights, skin tones, reflections on any existing reflective surfaces and the colors of the scene must all follow the new lighting. Preserve natural skin texture and the original photographic style and detail. Keep the original image dimensions and aspect ratio. Do not change the subject or scene, add or remove objects or people, or introduce text or watermarks.</pre>
+        </article>
+        <article class="lighting-card glass" id="light-29" data-lighting="29">
+          <a class="photo-link" href="./assets/lighting/29.webp" aria-label="بزرگ‌نمایی تصویر BLUE HOUR">
+            <img src="./assets/lighting/29.webp" width="768" height="1376" loading="lazy" decoding="async" alt="BLUE HOUR" lang="en">
+            <span class="photo-index" aria-hidden="true">29</span>
+            <span class="expand-icon" aria-hidden="true"></span>
+          </a>
+          <div class="card-detail">
+            <h3 lang="en">BLUE HOUR</h3>
+            <button class="copy-button" type="button" lang="en" aria-label="COPY PROMPT: BLUE HOUR" data-copy="full-29">
+              <span class="copy-icon" aria-hidden="true"></span><span class="copy-label">COPY PROMPT</span>
+            </button>
+          </div>
+          <pre id="full-29" lang="en" hidden>Keep: Relight this exact reference photograph. Preserve the same subject or subjects, their exact identity, facial features, natural age, skin tone, hair, body proportions, pose, expression, clothing and any existing accessories. Keep the same objects, environment, background, composition, framing, camera position, perspective and original aspect ratio. Only the lighting changes.
+
+Remove: Remove all of the existing lighting first, including its shadows, highlights, reflections, color casts, light beams and atmospheric glow. Add only the lighting required by the new setup. Adapt the lighting to the existing scene; simulate any missing light source from outside the frame instead of adding new objects, accessories or architectural features.
+
+New lighting: Blue hour: just after sunset, soft cool blue light filling the existing scene, no direct sun, a faint warm glow in the far background, even soft shadows, quiet mood.
+
+Finish: Shadows, highlights, skin tones, reflections on any existing reflective surfaces and the colors of the scene must all follow the new lighting. Preserve natural skin texture and the original photographic style and detail. Keep the original image dimensions and aspect ratio. Do not change the subject or scene, add or remove objects or people, or introduce text or watermarks.</pre>
+        </article>
+        <article class="lighting-card glass" id="light-30" data-lighting="30">
+          <a class="photo-link" href="./assets/lighting/30.webp" aria-label="بزرگ‌نمایی تصویر TV GLOW">
+            <img src="./assets/lighting/30.webp" width="768" height="1376" loading="lazy" decoding="async" alt="TV GLOW" lang="en">
+            <span class="photo-index" aria-hidden="true">30</span>
+            <span class="expand-icon" aria-hidden="true"></span>
+          </a>
+          <div class="card-detail">
+            <h3 lang="en">TV GLOW</h3>
+            <button class="copy-button" type="button" lang="en" aria-label="COPY PROMPT: TV GLOW" data-copy="full-30">
+              <span class="copy-icon" aria-hidden="true"></span><span class="copy-label">COPY PROMPT</span>
+            </button>
+          </div>
+          <pre id="full-30" lang="en" hidden>Keep: Relight this exact reference photograph. Preserve the same subject or subjects, their exact identity, facial features, natural age, skin tone, hair, body proportions, pose, expression, clothing and any existing accessories. Keep the same objects, environment, background, composition, framing, camera position, perspective and original aspect ratio. Only the lighting changes.
+
+Remove: Remove all of the existing lighting first, including its shadows, highlights, reflections, color casts, light beams and atmospheric glow. Add only the lighting required by the new setup. Adapt the lighting to the existing scene; simulate any missing light source from outside the frame instead of adding new objects, accessories or architectural features.
+
+New lighting: TV glow: dark scene lit only by a television out of frame, cold flickering blue-white light on the subject’s face and upper body, soft shadows, the surroundings in deep darkness.
+
+Finish: Shadows, highlights, skin tones, reflections on any existing reflective surfaces and the colors of the scene must all follow the new lighting. Preserve natural skin texture and the original photographic style and detail. Keep the original image dimensions and aspect ratio. Do not change the subject or scene, add or remove objects or people, or introduce text or watermarks.</pre>
+        </article>
+      </div>
+      <p id="no-results" class="empty-state" hidden>نتیجه‌ای پیدا نشد. نام انگلیسی یا شمارهٔ نورپردازی را بررسی کن.</p>
+    </section>
+
+    <section class="shell tools section" id="tools" aria-labelledby="tools-title">
+      <div class="section-heading" data-reveal>
+        <div>
+          <p class="section-kicker">در دست ساخت</p>
+          <h2 id="tools-title">ابزارهای بعدی استودیو</h2>
+        </div>
+      </div>
+      <div class="tool-grid">
+        <article class="tool-card glass" data-reveal>
+          <div class="tool-top"><span class="tool-icon icon-angles" aria-hidden="true"></span><span class="coming" lang="en" dir="ltr">Coming Soon</span></div>
+          <h3 lang="en" dir="ltr">AI CAMERA ANGLES</h3>
+          <p>زاویهٔ دید و قاب‌بندی دوربین</p>
+        </article>
+        <article class="tool-card glass" data-reveal>
+          <div class="tool-top"><span class="tool-icon icon-motion" aria-hidden="true"></span><span class="coming" lang="en" dir="ltr">Coming Soon</span></div>
+          <h3 lang="en" dir="ltr">AI CAMERA MOTION</h3>
+          <p>حرکت دوربین برای نماهای ویدیویی</p>
+        </article>
+        <article class="tool-card glass" data-reveal>
+          <div class="tool-top"><span class="tool-icon icon-pose" aria-hidden="true"></span><span class="coming" lang="en" dir="ltr">Coming Soon</span></div>
+          <h3 lang="en" dir="ltr">AI POSE LIBRARY</h3>
+          <p>حالت‌های بدن و ژست‌های پرتره</p>
+        </article>
+        <article class="tool-card glass" data-reveal>
+          <div class="tool-top"><span class="tool-icon icon-prompt" aria-hidden="true"></span><span class="coming" lang="en" dir="ltr">Coming Soon</span></div>
+          <h3 lang="en" dir="ltr">AI PROMPT LIBRARY</h3>
+          <p>پرامپت‌های آماده برای پروژه‌های خلاقانه</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <section class="shell social-footer" aria-labelledby="social-footer-title" lang="en" dir="ltr">
+      <h2 class="social-footer-title" id="social-footer-title">Follow PROMPTSTUDIIO</h2>
+      <div class="social-links">
+        <a class="social-link" href="https://www.instagram.com/promptstudiio/" target="_blank" rel="noopener noreferrer" aria-label="Instagram — PROMPTSTUDIIO">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          <span>Instagram</span>
+        </a>
+        <a class="social-link" href="https://t.me/promptstudiio" target="_blank" rel="noopener noreferrer" aria-label="Telegram — PROMPTSTUDIIO">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 4.3 18.6 20c-.25 1.1-.9 1.37-1.82.85l-5.08-3.74-2.45 2.36c-.27.27-.5.5-1.02.5l.36-5.18 9.43-8.52c.41-.36-.09-.56-.64-.2L5.73 13.41.72 11.84c-1.09-.34-1.11-1.09.23-1.61L20.53 2.7c.9-.33 1.7.2 1.47 1.6Z"/></svg>
+          <span>Telegram</span>
+        </a>
+      </div>
+    </section>
+
+    <div class="shell footer-layout">
+      <a class="brand" href="#top" lang="en" dir="ltr">
+        <img src="./assets/logo.png" width="240" height="158" loading="lazy" decoding="async" alt="">
+        <span>PROMPTSTUDIIO</span>
+      </a>
+      <a class="footer-link" href="#top">بازگشت به بالا</a>
+    </div>
+  </footer>
+
+  <p class="sr-only" id="copy-status" role="status"></p>
+  <p class="copy-error glass" id="copy-error" hidden>پرامپت کپی نشد. دسترسی کلیپ‌بورد مرورگر را بررسی کن و دوباره تلاش کن.</p>
+
+  <dialog id="image-dialog" class="image-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-header">
+      <h2 id="dialog-title" lang="en" dir="ltr"></h2>
+      <form method="dialog"><button class="close-button" aria-label="بستن تصویر" autofocus>×</button></form>
+    </div>
+    <div class="dialog-image">
+      <p class="loader" role="status" aria-label="در حال بارگذاری تصویر"></p>
+      <img id="large-photo" width="768" height="1376" alt="">
+      <p class="image-error" hidden>تصویر بارگذاری نشد.</p>
+    </div>
+  </dialog>
+
+<script id="hero-3d-motion">
+(()=>{
+ const stage=document.querySelector('.hero-stage'),panel=stage&&stage.querySelector('.hero-display');if(!panel)return;
+ const fine=matchMedia('(hover:hover) and (pointer:fine)'),reduce=matchMedia('(prefers-reduced-motion:reduce)');
+ let raf=0,px=0,py=0;
+ function reset(){cancelAnimationFrame(raf);raf=0;panel.style.setProperty('--rx','0deg');panel.style.setProperty('--ry','0deg');panel.style.setProperty('--shine-x','45%');panel.style.setProperty('--shine-y','15%')}
+ stage.addEventListener('pointermove',e=>{if(!fine.matches||reduce.matches||e.pointerType!=='mouse')return;const b=stage.getBoundingClientRect();px=Math.max(-1,Math.min(1,(e.clientX-b.left)/b.width*2-1));py=Math.max(-1,Math.min(1,(e.clientY-b.top)/b.height*2-1));if(raf)return;raf=requestAnimationFrame(()=>{raf=0;panel.style.setProperty('--rx',(-py*6).toFixed(2)+'deg');panel.style.setProperty('--ry',(px*8).toFixed(2)+'deg');panel.style.setProperty('--shine-x',(50+px*34)+'%');panel.style.setProperty('--shine-y',(50+py*34)+'%')})},{passive:true});
+ stage.addEventListener('pointerleave',reset);stage.addEventListener('pointercancel',reset);if(reduce.addEventListener)reduce.addEventListener('change',reset);if(fine.addEventListener)fine.addEventListener('change',reset);
+})();
+</script>
+</body>
+</html>
