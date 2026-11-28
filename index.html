@@ -18,6 +18,18 @@
 </script>
 <!-- End AdPix tag -->
   <script src="./app.js?v=analytics-1" defer></script>
+  <style id="social-footer-styles">
+    .social-footer { display:flex; flex-direction:column; align-items:center; gap:12px; padding-block:28px; border-bottom:1px solid var(--line); }
+    .social-footer-title { color:var(--muted); font:600 .76rem/1.3 var(--latin); letter-spacing:.16em; text-transform:uppercase; }
+    .social-links { display:flex; justify-content:center; flex-wrap:wrap; gap:10px; width:100%; }
+    .social-link { display:inline-flex; align-items:center; justify-content:center; gap:9px; min-height:48px; min-width:132px; padding:11px 17px; border:1px solid var(--line); border-radius:12px; background:linear-gradient(145deg,#23395790,#12274a70); box-shadow:inset 0 1px 0 #ffffff0d; color:var(--ink); font:600 .92rem/1.3 var(--latin); transition:transform .24s var(--ease),border-color .24s,background .24s,box-shadow .24s; }
+    .social-link svg { width:21px; height:21px; flex:none; }
+    .social-link:active { transform:scale(.97); }
+    @media (hover:hover) { .social-link:hover { transform:translateY(-3px); border-color:#a5c7ff99; background:#00429c50; box-shadow:0 6px 24px #00429c35; } }
+    @media (max-width:380px) { .social-links { gap:8px; } .social-link { min-width:0; flex:1 1 0; padding-inline:9px; gap:7px; } }
+    @media (max-width:420px) { .footer-layout { flex-wrap:wrap; padding-block:14px; } }
+    @media (prefers-reduced-motion:reduce) { .social-link:hover,.social-link:active { transform:none; } }
+  </style>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">پرش به محتوا</a>
@@ -785,6 +797,20 @@ Finish: Shadows, highlights, skin tones, reflections on any existing reflective 
   </main>
 
   <footer class="site-footer">
+    <section class="shell social-footer" aria-labelledby="social-footer-title" lang="en" dir="ltr">
+      <h2 class="social-footer-title" id="social-footer-title">Follow PROMPTSTUDIIO</h2>
+      <div class="social-links">
+        <a class="social-link" href="https://www.instagram.com/promptstudiio?hvrq=dDBoNDk4Y2hqdndk" target="_blank" rel="noopener noreferrer" aria-label="Instagram — PROMPTSTUDIIO">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          <span>Instagram</span>
+        </a>
+        <a class="social-link" href="https://t.me/promptstudiio" target="_blank" rel="noopener noreferrer" aria-label="Telegram — PROMPTSTUDIIO">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 4.3 18.6 20c-.25 1.1-.9 1.37-1.82.85l-5.08-3.74-2.45 2.36c-.27.27-.5.5-1.02.5l.36-5.18 9.43-8.52c.41-.36-.09-.56-.64-.2L5.73 13.41.72 11.84c-1.09-.34-1.11-1.09.23-1.61L20.53 2.7c.9-.33 1.7.2 1.47 1.6Z"/></svg>
+          <span>Telegram</span>
+        </a>
+      </div>
+    </section>
+
     <div class="shell footer-layout">
       <a class="brand" href="#top" lang="en" dir="ltr">
         <img src="./assets/logo.png" width="240" height="158" loading="lazy" decoding="async" alt="">
